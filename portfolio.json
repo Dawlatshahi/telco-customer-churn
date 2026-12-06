@@ -1,0 +1,14 @@
+{
+  "title": "Customer Churn Prediction",
+  "category": "Python",
+  "summary": "Spotting telecom customers at risk of leaving before they go.",
+  "year": "2025",
+  "tags": ["pandas", "scikit-learn", "MSc coursework"],
+  "image": "figures/roc_comparison.png",
+  "imageAlt": "ROC curve comparison of Logistic Regression and Random Forest on the Telco churn test set",
+  "metrics": [
+    { "value": "0.836", "label": "ROC-AUC" },
+    { "value": "7,032", "label": "Customers analysed" },
+    { "value": "2", "label": "Models compared" }
+  ]
+}
