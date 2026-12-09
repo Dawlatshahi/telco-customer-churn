@@ -22,3 +22,5 @@ data/raw/*
 
 # Apple Pages working documents
 *.pages
+# course report (kept local only)
+report/

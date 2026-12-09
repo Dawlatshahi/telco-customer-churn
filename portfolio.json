@@ -1,14 +1,28 @@
 {
   "title": "Customer Churn Prediction",
   "category": "Python",
-  "summary": "Spotting telecom customers at risk of leaving before they go.",
+  "summary": "Finds which telecom customers are likely to leave and compares two models that flag them early.",
   "year": "2025",
-  "tags": ["pandas", "scikit-learn", "MSc coursework"],
-  "image": "figures/roc_comparison.png",
-  "imageAlt": "ROC curve comparison of Logistic Regression and Random Forest on the Telco churn test set",
+  "tags": ["Python", "pandas", "scikit-learn", "Classification"],
+  "image": "figures/portfolio-cover.png",
+  "imageAlt": "ROC curves of Logistic Regression and Random Forest next to a bar chart of churn rate by contract type",
   "metrics": [
-    { "value": "0.836", "label": "ROC-AUC" },
+    { "value": "0.836", "label": "ROC-AUC (Logistic Regression)" },
     { "value": "7,032", "label": "Customers analysed" },
-    { "value": "2", "label": "Models compared" }
+    { "value": "42.7%", "label": "Churn on month-to-month contracts" }
+  ],
+  "problem": "A telecom company loses about one in four customers. It needs to know who is likely to leave, and why, so a retention team can act before they go.",
+  "tools": ["Python", "pandas", "Matplotlib", "seaborn", "scikit-learn", "Jupyter"],
+  "approach": [
+    "Cleaned the IBM Telco data in pandas: fixed TotalCharges stored as text and removed 11 new customers with blank charges (7,043 to 7,032 rows).",
+    "Explored churn drivers: contract type, tenure and monthly charges, with class balance and correlations.",
+    "Built scikit-learn pipelines (scaling and one-hot encoding) for Logistic Regression and Random Forest on a stratified 80/20 split.",
+    "Compared both models on the test set with accuracy, precision, recall, F1 and ROC-AUC."
+  ],
+  "outcome": [
+    "Logistic Regression performed best: ROC-AUC 0.836, accuracy 80.45%, recall 57.49% (Random Forest: ROC-AUC 0.813, recall 48.93%).",
+    "Month-to-month customers churn at 42.71%, compared with 11.28% on one-year and 2.85% on two-year contracts.",
+    "Churners are newer (median tenure 10 vs 38 months) and pay more (median monthly charge 79.65 vs 64.45).",
+    "Next steps: tune the decision threshold for recall, try class weights and use cross-validation."
   ]
 }
